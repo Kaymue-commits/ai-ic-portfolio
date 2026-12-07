@@ -1,0 +1,561 @@
+{
+  "model_parameters": 1268,
+  "selected_epoch": 23,
+  "train_backgrounds": 160,
+  "validation_backgrounds": 32,
+  "backgrounds_per_epoch_low": 80,
+  "optimizer_steps": 480,
+  "bootstrap_replicates": 10000,
+  "labels": [
+    "NW",
+    "NE",
+    "SW",
+    "SE"
+  ],
+  "sha256_weights": {
+    "old": "03f9b1d9d0b2af8af1371be9d1be268d9dc27f9ffc06e864a047e7224a7527c7",
+    "augmented": "d47bc765f9764c7e318dbe7644443a0c64716d2dbc0b3a8af652f9375dbaa236"
+  },
+  "splits": {
+    "test": {
+      "images": 256,
+      "groups": 64,
+      "methods": {
+        "old_wkv": {
+          "correct": 256,
+          "accuracy": 1.0,
+          "groups_all_correct": 64,
+          "confusion": [
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              64,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              64
+            ]
+          ]
+        },
+        "aug_wkv": {
+          "correct": 256,
+          "accuracy": 1.0,
+          "groups_all_correct": 64,
+          "confusion": [
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              64,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              64
+            ]
+          ]
+        },
+        "brightest": {
+          "correct": 256,
+          "accuracy": 1.0,
+          "groups_all_correct": 64,
+          "confusion": [
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              64,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              64
+            ]
+          ]
+        },
+        "median": {
+          "correct": 256,
+          "accuracy": 1.0,
+          "groups_all_correct": 64,
+          "confusion": [
+            [
+              64,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              64,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              64,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              64
+            ]
+          ]
+        }
+      },
+      "paired_vs_old": {
+        "aug_wkv": {
+          "delta": 0.0,
+          "ci95_background_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "corrected": 0,
+          "lost": 0,
+          "backgrounds_improved": 0,
+          "backgrounds_regressed": 0,
+          "backgrounds_tied": 64
+        },
+        "brightest": {
+          "delta": 0.0,
+          "ci95_background_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "corrected": 0,
+          "lost": 0,
+          "backgrounds_improved": 0,
+          "backgrounds_regressed": 0,
+          "backgrounds_tied": 64
+        },
+        "median": {
+          "delta": 0.0,
+          "ci95_background_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "corrected": 0,
+          "lost": 0,
+          "backgrounds_improved": 0,
+          "backgrounds_regressed": 0,
+          "backgrounds_tied": 64
+        }
+      },
+      "augmented_vs_median": {
+        "delta": 0.0,
+        "ci95_background_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "corrected": 0,
+        "lost": 0,
+        "backgrounds_improved": 0,
+        "backgrounds_regressed": 0,
+        "backgrounds_tied": 64
+      }
+    },
+    "stress": {
+      "images": 128,
+      "groups": 32,
+      "methods": {
+        "old_wkv": {
+          "correct": 50,
+          "accuracy": 0.390625,
+          "groups_all_correct": 1,
+          "confusion": [
+            [
+              19,
+              13,
+              0,
+              0
+            ],
+            [
+              3,
+              29,
+              0,
+              0
+            ],
+            [
+              17,
+              14,
+              1,
+              0
+            ],
+            [
+              4,
+              27,
+              0,
+              1
+            ]
+          ]
+        },
+        "aug_wkv": {
+          "correct": 78,
+          "accuracy": 0.609375,
+          "groups_all_correct": 13,
+          "confusion": [
+            [
+              20,
+              2,
+              5,
+              5
+            ],
+            [
+              4,
+              18,
+              6,
+              4
+            ],
+            [
+              4,
+              3,
+              21,
+              4
+            ],
+            [
+              3,
+              3,
+              7,
+              19
+            ]
+          ]
+        },
+        "brightest": {
+          "correct": 73,
+          "accuracy": 0.5703125,
+          "groups_all_correct": 14,
+          "confusion": [
+            [
+              20,
+              5,
+              3,
+              4
+            ],
+            [
+              6,
+              19,
+              3,
+              4
+            ],
+            [
+              6,
+              5,
+              17,
+              4
+            ],
+            [
+              6,
+              6,
+              3,
+              17
+            ]
+          ]
+        },
+        "median": {
+          "correct": 75,
+          "accuracy": 0.5859375,
+          "groups_all_correct": 14,
+          "confusion": [
+            [
+              19,
+              5,
+              5,
+              3
+            ],
+            [
+              4,
+              20,
+              5,
+              3
+            ],
+            [
+              5,
+              5,
+              19,
+              3
+            ],
+            [
+              5,
+              5,
+              5,
+              17
+            ]
+          ]
+        }
+      },
+      "paired_vs_old": {
+        "aug_wkv": {
+          "delta": 0.21875,
+          "ci95_background_bootstrap": [
+            0.1328125,
+            0.3046875
+          ],
+          "corrected": 41,
+          "lost": 13,
+          "backgrounds_improved": 17,
+          "backgrounds_regressed": 1,
+          "backgrounds_tied": 14
+        },
+        "brightest": {
+          "delta": 0.1796875,
+          "ci95_background_bootstrap": [
+            0.0859375,
+            0.2734375
+          ],
+          "corrected": 35,
+          "lost": 12,
+          "backgrounds_improved": 13,
+          "backgrounds_regressed": 3,
+          "backgrounds_tied": 16
+        },
+        "median": {
+          "delta": 0.1953125,
+          "ci95_background_bootstrap": [
+            0.1015625,
+            0.2890625
+          ],
+          "corrected": 37,
+          "lost": 12,
+          "backgrounds_improved": 13,
+          "backgrounds_regressed": 2,
+          "backgrounds_tied": 17
+        }
+      },
+      "augmented_vs_median": {
+        "delta": 0.0234375,
+        "ci95_background_bootstrap": [
+          -0.0234375,
+          0.0703125
+        ],
+        "corrected": 11,
+        "lost": 8,
+        "backgrounds_improved": 4,
+        "backgrounds_regressed": 1,
+        "backgrounds_tied": 27
+      }
+    },
+    "audit_low": {
+      "images": 256,
+      "groups": 64,
+      "methods": {
+        "old_wkv": {
+          "correct": 107,
+          "accuracy": 0.41796875,
+          "groups_all_correct": 3,
+          "confusion": [
+            [
+              43,
+              21,
+              0,
+              0
+            ],
+            [
+              11,
+              53,
+              0,
+              0
+            ],
+            [
+              36,
+              24,
+              4,
+              0
+            ],
+            [
+              15,
+              42,
+              0,
+              7
+            ]
+          ]
+        },
+        "aug_wkv": {
+          "correct": 159,
+          "accuracy": 0.62109375,
+          "groups_all_correct": 29,
+          "confusion": [
+            [
+              47,
+              4,
+              8,
+              5
+            ],
+            [
+              11,
+              37,
+              8,
+              8
+            ],
+            [
+              12,
+              5,
+              39,
+              8
+            ],
+            [
+              10,
+              7,
+              11,
+              36
+            ]
+          ]
+        },
+        "brightest": {
+          "correct": 135,
+          "accuracy": 0.52734375,
+          "groups_all_correct": 25,
+          "confusion": [
+            [
+              36,
+              7,
+              5,
+              16
+            ],
+            [
+              11,
+              32,
+              5,
+              16
+            ],
+            [
+              11,
+              7,
+              30,
+              16
+            ],
+            [
+              14,
+              8,
+              5,
+              37
+            ]
+          ]
+        },
+        "median": {
+          "correct": 155,
+          "accuracy": 0.60546875,
+          "groups_all_correct": 32,
+          "confusion": [
+            [
+              46,
+              4,
+              8,
+              6
+            ],
+            [
+              15,
+              36,
+              8,
+              5
+            ],
+            [
+              16,
+              5,
+              38,
+              5
+            ],
+            [
+              16,
+              5,
+              8,
+              35
+            ]
+          ]
+        }
+      },
+      "paired_vs_old": {
+        "aug_wkv": {
+          "delta": 0.203125,
+          "ci95_background_bootstrap": [
+            0.1328125,
+            0.2734375
+          ],
+          "corrected": 73,
+          "lost": 21,
+          "backgrounds_improved": 32,
+          "backgrounds_regressed": 6,
+          "backgrounds_tied": 26
+        },
+        "brightest": {
+          "delta": 0.109375,
+          "ci95_background_bootstrap": [
+            0.03125,
+            0.1875
+          ],
+          "corrected": 65,
+          "lost": 37,
+          "backgrounds_improved": 23,
+          "backgrounds_regressed": 12,
+          "backgrounds_tied": 29
+        },
+        "median": {
+          "delta": 0.1875,
+          "ci95_background_bootstrap": [
+            0.11328125,
+            0.2618164062499986
+          ],
+          "corrected": 71,
+          "lost": 23,
+          "backgrounds_improved": 29,
+          "backgrounds_regressed": 9,
+          "backgrounds_tied": 26
+        }
+      },
+      "augmented_vs_median": {
+        "delta": 0.015625,
+        "ci95_background_bootstrap": [
+          -0.03515625,
+          0.06259765624999858
+        ],
+        "corrected": 24,
+        "lost": 20,
+        "backgrounds_improved": 9,
+        "backgrounds_regressed": 5,
+        "backgrounds_tied": 50
+      }
+    }
+  }
+}
