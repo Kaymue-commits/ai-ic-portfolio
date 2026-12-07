@@ -1,2 +1,13 @@
-# ai-ic-portfolio
-Runnable AI and IC engineering demonstrations: analog evaluation, RTL verification, neuromorphic events, inference performance, and NPU tiling.
+# AI 与芯片工程作品集
+
+五个可独立运行的公开示例，分别对应模拟电路评测、数字设计验证、机器人端侧计算、云端推理和 NPU 数据流。每个目录提供源代码、运行方法和可复核的示例结果。模拟输入、时间与硬件参数的假设列在各项目说明中。
+
+| 项目 | 示例回答的问题 | 验证方式 |
+| --- | --- | --- |
+| [CSA 模拟电路 AI 诊断评测](csa-evaluation/) | 模型有没有混用频率？一组寄生替换能支持多细的归因？ | 用合成 AC/DC 数据对两份回答逐项评分 |
+| [ChipBench-001 RTL 自动评测](chipbench-rtl/) | 一组测试能否发现复位优先级、使能保持和计数回绕错误？ | 以 262 个输入检查正确实现及三个变异体 |
+| [RobotBrain 事件感知与控制期限](robotbrain-events/) | 稀疏事件和周期推理共享资源时，哪些帧会错过 1 ms 期限？ | 重放 16 帧合成倾角轨迹并改变推理开销 |
+| [TrainCore 云端推理性能模型](traincore-roofline/) | 相同硬件上，预填充和逐 token 解码各受哪类资源限制？ | 逐项计算 FLOP、权重与 KV 搬运量及理想延迟下界 |
+| [NPU 矩阵乘分块与 SRAM 预算](npu-tiling/) | 片上容量有限且矩阵不能整除时，怎样权衡搬运量和尾块浪费？ | 枚举候选分块，核算 SRAM、外存字节与 MAC 利用率 |
+
+可从任一目录的 README 开始。Python 示例使用标准库；ChipBench 也提供 Icarus Verilog 自检测试平台及 Yosys 综合入口。
