@@ -1,0 +1,15 @@
+{
+  "shape": [
+    197,
+    96,
+    80
+  ],
+  "sram_budget_bytes": 16384,
+  "tile": [
+    64,
+    32,
+    16
+  ],
+  "tile_sram_bytes": 11264,
+  "logical_traffic_bytes": 153648
+}
