@@ -1,0 +1,8 @@
+row_id,analysis,variant,process,supply_v,temp_c,load_pf,freq_hz,ad_v_v,acm_v_v,vos_uv,intervention
+AC-A,ac,schematic,typ,3.3,40,220,20000,80,0.00008,,none
+AC-B,ac,pex,typ,3.3,40,220,20000,78,0.0039,,none
+AC-C,ac,pex,typ,3.3,40,220,80000,76,0.0152,,none
+AC-D,ac,pex,typ,3.3,85,220,20000,77,0.0077,,none
+DC-A,dc,pex,typ,3.3,40,220,,,,-313,none
+DC-B,dc,pex_group_replaced,typ,3.3,40,220,,,,-149,input_and_bias_group
+DC-C,dc,pex_group_replaced,typ,3.3,85,220,,,,-101,input_and_bias_group

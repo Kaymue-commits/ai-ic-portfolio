@@ -1,0 +1,10 @@
+{
+  "ac_rows": ["AC-A", "AC-B"],
+  "schematic_cmrr_db": 120.0,
+  "pex_cmrr_db": 86.02,
+  "cmrr_loss_db": 33.98,
+  "offset_rows": ["DC-A", "DC-B"],
+  "offset_magnitude_reduction_uv": 164.0,
+  "supported_scope": "group",
+  "next_test": "one_branch_at_a_time"
+}
