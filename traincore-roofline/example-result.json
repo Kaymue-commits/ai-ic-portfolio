@@ -1,0 +1,7 @@
+{
+  "kind": "analytical estimate",
+  "batch": 1,
+  "context": 512,
+  "prefill_bound": "compute",
+  "decode_bound": "bandwidth"
+}
