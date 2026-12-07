@@ -1,0 +1,17 @@
+{
+  "source": "synthetic tilt trace",
+  "frames": 16,
+  "deadline_us": 1000,
+  "cases": [
+    {
+      "dense_cost_us": 720,
+      "late_frames": 2,
+      "min_slack_us": -60
+    },
+    {
+      "dense_cost_us": 500,
+      "late_frames": 0,
+      "min_slack_us": 160
+    }
+  ]
+}
